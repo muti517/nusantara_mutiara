@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jelajahi kekayaan budaya Indonesia bersama NUSANTARA.">
+  <title>NUSANTARA — Indonesian Culture</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="#home">NUSANTARA<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi">☰</button>
+    <nav id="navMenu">
+      <a href="#home">Beranda</a>
+      <a href="#explore">Jelajahi</a>
+      <a href="#about">Tentang</a>
+    </nav>
+    <a class="nav-cta" href="#explore">Mulai Jelajahi <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> WARISAN • CERITA • KEINDAHAN</p>
+        <h1>Mengenal budaya,<br><em>merayakan Indonesia.</em></h1>
+        <p class="hero-desc">Setiap daerah punya cerita, setiap tradisi punya makna. Mari mengenal kekayaan budaya Indonesia dari dekat.</p>
+        <a class="primary-btn" href="#explore">Jelajahi budaya <span>↗</span></a>
+        <div class="hero-note"><span class="note-line"></span> Dari Sabang sampai Merauke</div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-photo">
+          <img src="images/hero-budaya.jpg" alt="Foto budaya Indonesia" onerror="this.parentElement.classList.add('empty-photo'); this.style.display='none'">
+          <div class="photo-placeholder"><span>01 / INDONESIA</span><strong>Letakkan foto<br>budaya pilihanmu di sini</strong><small>images/hero-budaya.jpg</small></div>
+        </div>
+        <div class="hero-stamp">BHINNEKA<br>TUNGGAL IKA</div>
+        <div class="hero-caption">KEBERAGAMAN DALAM KEINDAHAN</div>
+      </div>
+    </section>
+
+    <section class="intro section-wrap">
+      <p class="eyebrow">KENALI LEBIH DEKAT</p>
+      <div class="intro-row">
+        <h2>Indonesia bukan hanya tempat.<br>Indonesia adalah <em>cerita.</em></h2>
+        <p>Dari arsitektur rumah adat hingga cita rasa kuliner, budaya menjadi bagian dari identitas yang diwariskan dari generasi ke generasi.</p>
+      </div>
+    </section>
+
+    <section class="explore section-wrap" id="explore">
+      <div class="section-heading">
+        <div><p class="eyebrow">JELAJAHI KEKAYAAN KITA</p><h2>Ragam budaya <em>Nusantara</em></h2></div>
+        <p>Pilih kategori dan temukan keunikan<br>budaya dari berbagai daerah.</p>
+      </div>
+      <div class="filter-bar" aria-label="Filter kategori budaya">
+        <button class="filter active" data-filter="semua">Semua</button>
+        <button class="filter" data-filter="rumah">Rumah adat</button>
+        <button class="filter" data-filter="pakaian">Pakaian adat</button>
+        <button class="filter" data-filter="tarian">Tarian</button>
+        <button class="filter" data-filter="kuliner">Kuliner</button>
+      </div>
+      <div class="culture-grid" id="cultureGrid">
+        <article class="culture-card" data-category="rumah">
+          <div class="card-image"><img src="images/rumah-gadang.jpg" alt="Rumah Gadang" onerror="this.style.display='none';this.parentElement.classList.add('image-empty')"><span class="image-label">SUMATERA BARAT</span></div>
+          <div class="card-info"><span>01 — RUMAH ADAT</span><h3>Rumah Gadang</h3><p>Rumah tradisional Minangkabau dengan bentuk atap yang khas.</p></div>
+        </article>
+        <article class="culture-card" data-category="rumah">
+          <div class="card-image"><img src="images/rumah-joglo.jpg" alt="Rumah Joglo" onerror="this.style.display='none';this.parentElement.classList.add('image-empty')"><span class="image-label">JAWA TENGAH</span></div>
+          <div class="card-info"><span>02 — RUMAH ADAT</span><h3>Rumah Joglo</h3><p>Arsitektur tradisional Jawa yang dikenal dengan atap joglo yang menjulang.</p></div>
+        </article>
+        <article class="culture-card" data-category="rumah">
+          <div class="card-image"><img src="images/tongkonan.jpg" alt="Tongkonan" onerror="this.style.display='none';this.parentElement.classList.add('image-empty')"><span class="image-label">SULAWESI SELATAN</span></div>
+          <div class="card-info"><span>03 — RUMAH ADAT</span><h3>Tongkonan</h3><p>Rumah adat Toraja dengan atap melengkung menyerupai perahu.</p></div>
+        </article>
+        <article class="culture-card" data-category="pakaian">
+          <div class="card-image"><img src="images/kebaya.jpg" alt="Kebaya" onerror="this.style.display='none';this.parentElement.classList.add('image-empty')"><span class="image-label">INDONESIA</span></div>
+          <div class="card-info"><span>04 — PAKAIAN ADAT</span><h3>Kebaya</h3><p>Busana tradisional yang anggun dan menjadi bagian budaya Indonesia.</p></div>
+        </article>
+        <article class="culture-card" data-category="pakaian">
+          <div class="card-image"><img src="images/baju-bodo.jpg" alt="Baju Bodo" onerror="this.style.display='none';this.parentElement.classList.add('image-empty')"><span class="image-label">SULAWESI SELATAN</span></div>
+          <div class="card-info"><span>05 — PAKAIAN ADAT</span><h3>Baju Bodo</h3><p>Busana perempuan Bugis-Makassar berpotongan longgar dan berlengan pendek.</p></div>
+        </article>
+        <article class="culture-card" data-category="pakaian">
+          <div class="card-image"><img src="images/payas-agung.jpg" alt="Payas Agung" onerror="this.style.display='none';this.parentElement.classList.add('image-empty')"><span class="image-label">BALI</span></div>
+          <div class="card-info"><span>06 — PAKAIAN ADAT</span><h3>Payas Agung</h3><p>Busana adat Bali yang megah, dikenakan pada upacara penting.</p></div>
+        </article>
+        <article class="culture-card" data-category="tarian">
+          <div class="card-image"><img src="images/tari-saman.jpg" alt="Tari Saman" onerror="this.style.display='none';this.parentElement.classList.add('image-empty')"><span class="image-label">ACEH</span></div>
+          <div class="card-info"><span>07 — TARIAN</span><h3>Tari Saman</h3><p>Tarian khas Aceh yang terkenal dengan gerakan kompak dan dinamis.</p></div>
+        </article>
+        <article class="culture-card" data-category="tarian">
+          <div class="card-image"><img src="images/tari-kecak.jpg" alt="Tari Kecak" onerror="this.style.display='none';this.parentElement.classList.add('image-empty')"><span class="image-label">BALI</span></div>
+          <div class="card-info"><span>08 — TARIAN</span><h3>Tari Kecak</h3><p>Pertunjukan tari yang menghadirkan paduan gerak dan suara khas.</p></div>
+        </article>
+        <article class="culture-card" data-category="tarian">
+          <div class="card-image"><img src="images/tari-piring.jpg" alt="Tari Piring" onerror="this.style.display='none';this.parentElement.classList.add('image-empty')"><span class="image-label">SUMATERA BARAT</span></div>
+          <div class="card-info"><span>09 — TARIAN</span><h3>Tari Piring</h3><p>Tarian Minangkabau dengan piring yang diayunkan di kedua tangan.</p></div>
+        </article>
+        <article class="culture-card" data-category="kuliner">
+          <div class="card-image"><img src="images/rendang.jpg" alt="Rendang" onerror="this.style.display='none';this.parentElement.classList.add('image-empty')"><span class="image-label">SUMATERA BARAT</span></div>
+          <div class="card-info"><span>10 — KULINER</span><h3>Rendang</h3><p>Hidangan Minangkabau kaya rempah yang dikenal hingga mancanegara.</p></div>
+        </article>
+        <article class="culture-card" data-category="kuliner">
+          <div class="card-image"><img src="images/gudeg.jpg" alt="Gudeg" onerror="this.style.display='none';this.parentElement.classList.add('image-empty')"><span class="image-label">YOGYAKARTA</span></div>
+          <div class="card-info"><span>11 — KULINER</span><h3>Gudeg</h3><p>Olahan nangka muda bersantan dengan cita rasa manis khas.</p></div>
+        </article>
+        <article class="culture-card" data-category="kuliner">
+          <div class="card-image"><img src="images/papeda.jpg" alt="Papeda" onerror="this.style.display='none';this.parentElement.classList.add('image-empty')"><span class="image-label">MALUKU & PAPUA</span></div>
+          <div class="card-info"><span>12 — KULINER</span><h3>Papeda</h3><p>Bubur sagu kenyal yang biasa disantap dengan ikan kuah kuning.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="quote-section">
+      <div class="quote-mark">“</div>
+      <blockquote>Berbeda-beda, tetapi tetap satu.<br><em>Itulah indahnya Indonesia.</em></blockquote>
+      <p>BHINNEKA TUNGGAL IKA</p>
+    </section>
+
+    <section class="about section-wrap" id="about">
+      <div class="about-art"><div class="about-pattern">N</div><span>INDONESIAN<br>CULTURAL HERITAGE</span></div>
+      <div class="about-copy"><p class="eyebrow">TENTANG WEBSITE</p><h2>Menjaga cerita,<br><em>mengenalkan budaya.</em></h2><p>NUSANTARA merupakan website informasi yang dibuat untuk memperkenalkan keberagaman budaya Indonesia. Melalui kumpulan foto dan informasi singkat, pengunjung diajak mengenal warisan budaya dari berbagai daerah.</p><div class="creator"><span>WEBSITE CREATED BY</span><strong>Mutiara Nova</strong><small>Sistem Informasi</small></div></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home">NUSANTARA<span>.</span></a><p>Merayakan keberagaman budaya Indonesia.</p><small>© 2026 NUSANTARA — Created by Mutiara Nova</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
